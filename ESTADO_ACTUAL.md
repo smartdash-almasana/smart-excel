@@ -1,13 +1,16 @@
 # Estado actual de poc-agente-pyme
 
 ## Alcance actual
-Trabajar solo sobre este módulo local:
+Trabajar solo sobre este modulo local:
 `E:\BuenosPasos\smartexcel\poc-agente-pyme`
 
-No hay repositorio Git activo en este árbol.
-Se trata de una copia suelta no versionada.
+Repositorio Git activo sobre este modulo.
+Branch actual: `main`.
+Remote: `origin` -> `https://github.com/smartdash-almasana/smart-excel.git`.
+Baseline confirmado: `c90be39`.
+Estado local verificado: limpio.
 
-## Código a preservar
+## Codigo a preservar
 ### agent
 - excel_reader.py
 - run_pipeline_local.py
@@ -22,6 +25,13 @@ Se trata de una copia suelta no versionada.
 - services.py
 - requirements.txt
 
+## Documentacion local a preservar
+- README.md
+- ESTADO_ACTUAL.md
+- INVENTARIO_OPERATIVO.md
+- COMANDOS_OPERATIVOS.md
+- docs/
+
 ## Artefactos preservados por continuidad
 ### output
 - output/reporte_operativo.txt
@@ -33,7 +43,7 @@ No hay `__pycache__` en `agent` ni en `backend`.
 No hay archivos `.log` activos en `backend`.
 
 ## Criterio operativo actual
-No reabrir teoría.
+No reabrir teoria.
 No mezclar otros repos.
 No tocar infraestructura.
-Prioridad actual: continuidad estricta, limpieza mínima, documentación mínima, preparación para reconstruir control del estado sin romper el hilo de trabajo.
+Prioridad actual: continuidad estricta, limpieza minima, documentacion minima, preparacion para reconstruir control del estado sin romper el hilo de trabajo.

@@ -17,9 +17,18 @@
 - services.py
 - requirements.txt
 
-## documentación local
+## documentacion local
+- README.md
 - ESTADO_ACTUAL.md
 - .gitignore
+- INVENTARIO_OPERATIVO.md
+- COMANDOS_OPERATIVOS.md
+- docs/PRODUCT_INTENT.md
+- docs/ARCHITECTURE.md
+- docs/API_SPEC.md
+- docs/OPERATIONAL_RUNBOOK.md
+- docs/SPEC_DRIVEN_BASELINE.md
+- docs/FILE_MANIFEST.md
 
-## criterio de preservación
-Preservar todo lo listado arriba como base mínima de continuidad del módulo.
+## criterio de preservacion
+Preservar todo lo listado arriba como base minima de continuidad del modulo.
