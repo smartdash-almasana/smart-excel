@@ -1,0 +1,128 @@
+=== RUN STDOUT ===
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n- Textil Sur — $180000 — 9 días\n¿Querés que prepare mensajes de cobro?"}
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Hotel Río — $410000 — 37 días\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n¿Querés que prepare mensajes de cobro?"}
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Hotel Río — $410000 — 37 días\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n¿Querés que prepare mensajes de cobro?"}
+=== Ejecucion Pipeline Local MVP ===
+timestamp: 2026-03-26T14:18:51
+backend_url: http://127.0.0.1:8000/findings
+
+[excel] E:\BuenosPasos\smartexcel\poc-agente-pyme\agent\data\cobranzas.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+- Textil Sur — $180000 — 9 días
+¿Querés que prepare mensajes de cobro?
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\07_formulas_ocultos.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Hotel Río — $410000 — 37 días
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+¿Querés que prepare mensajes de cobro?
+warnings:
+[{"code": "hidden_relevant_rows", "message": "Hay filas ocultas con datos en columnas relevantes.", "details": {"rows": [6]}}]
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\05_color_como_dato.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Hotel Río — $410000 — 37 días
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+¿Querés que prepare mensajes de cobro?
+warnings:
+[{"code": "color_semantics_out_of_scope", "message": "Este caso depende de semantica por color y queda fuera de alcance del MVP actual.", "details": {}}]
+
+REPORTE_PATH=E:\BuenosPasos\smartexcel\poc-agente-pyme\agent\output\reporte_operativo.txt
+
+=== RUN STDERR ===
+C:\Users\PC\AppData\Roaming\Python\Python314\site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (7.2.0)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+
+=== BACKEND LOG ===
+C:\Users\PC\AppData\Roaming\Python\Python314\site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (7.2.0)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+INFO:     Started server process [776]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+Hoy tens deudas vencidas relevantes:
+- Distribuidora Centro  $320000  22 das
+- Almacen Norte  $250000  17 das
+- Textil Sur  $180000  9 das
+Quers que prepare mensajes de cobro?
+Mensaje enviado a Telegram correctamente.
+Telegram API Response: 200
+INFO:     127.0.0.1:62269 - "POST /findings HTTP/1.1" 200 OK
+Hoy tens deudas vencidas relevantes:
+- Hotel Ro  $410000  37 das
+- Distribuidora Centro  $320000  22 das
+- Almacen Norte  $250000  17 das
+Quers que prepare mensajes de cobro?
+Mensaje enviado a Telegram correctamente.
+Telegram API Response: 200
+INFO:     127.0.0.1:62271 - "POST /findings HTTP/1.1" 200 OK
+Hoy tens deudas vencidas relevantes:
+- Hotel Ro  $410000  37 das
+- Distribuidora Centro  $320000  22 das
+- Almacen Norte  $250000  17 das
+Quers que prepare mensajes de cobro?
+Mensaje enviado a Telegram correctamente.
+Telegram API Response: 200
+INFO:     127.0.0.1:62274 - "POST /findings HTTP/1.1" 200 OK
+
+
+=== RUN UPDATE (formula_non_relevant_detected) ===
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n- Textil Sur — $180000 — 9 días\n¿Querés que prepare mensajes de cobro?"}
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Hotel Río — $410000 — 37 días\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n¿Querés que prepare mensajes de cobro?"}
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Hotel Río — $410000 — 37 días\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n¿Querés que prepare mensajes de cobro?"}
+=== Ejecucion Pipeline Local MVP ===
+timestamp: 2026-03-26T14:33:42
+backend_url: http://127.0.0.1:8000/findings
+
+[excel] E:\BuenosPasos\smartexcel\poc-agente-pyme\agent\data\cobranzas.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+- Textil Sur — $180000 — 9 días
+¿Querés que prepare mensajes de cobro?
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\07_formulas_ocultos.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Hotel Río — $410000 — 37 días
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+¿Querés que prepare mensajes de cobro?
+warnings:
+[{"code": "hidden_relevant_rows", "message": "Hay filas ocultas con datos en columnas relevantes.", "details": {"rows": [6]}}, {"code": "formula_non_relevant_detected", "message": "Se detectaron fórmulas en columnas no relevantes para el scoring MVP; se registran solo como trazabilidad.", "details": {"total_count": 4, "columns": [{"column": "Saldo", "column_letter": "F", "rows": [4, 5, 6, 7], "count": 4}]}}]
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\05_color_como_dato.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Hotel Río — $410000 — 37 días
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+¿Querés que prepare mensajes de cobro?
+warnings:
+[{"code": "color_semantics_out_of_scope", "message": "Este caso depende de semantica por color y queda fuera de alcance del MVP actual.", "details": {}}]
+
+REPORTE_PATH=E:\BuenosPasos\smartexcel\poc-agente-pyme\agent\output\reporte_operativo.txt
+
+=== STDERR ===
+C:\Users\PC\AppData\Roaming\Python\Python314\site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (7.2.0)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(

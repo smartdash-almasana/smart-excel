@@ -1,0 +1,168 @@
+=== RUN STDOUT ===
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n- Textil Sur — $180000 — 9 días\n¿Querés que prepare mensajes de cobro?"}
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Hotel Río — $410000 — 37 días\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n¿Querés que prepare mensajes de cobro?"}
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Hotel Río — $410000 — 36 días\n- ALMACEN NORTE — $250000 — 17 días\n- Librería Sur — $120000 — 4 días\n¿Querés que prepare mensajes de cobro?"}
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Hotel Río — $410000 — 37 días\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n¿Querés que prepare mensajes de cobro?"}
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n¿Querés que prepare mensajes de cobro?"}
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Hotel Río — $410000 — 37 días\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n¿Querés que prepare mensajes de cobro?"}
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Hotel Río — $410000 — 37 días\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n¿Querés que prepare mensajes de cobro?"}
+200
+{"summary":"Hoy tenés deudas vencidas relevantes:\n- Hotel Río — $410000 — 37 días\n- Distribuidora Centro — $320000 — 22 días\n- Almacen Norte — $250000 — 17 días\n¿Querés que prepare mensajes de cobro?"}
+=== Ejecucion Pipeline Local MVP ===
+timestamp: 2026-03-26T14:13:44
+backend_url: http://127.0.0.1:8000/findings
+
+[excel] E:\BuenosPasos\smartexcel\poc-agente-pyme\agent\data\cobranzas.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+- Textil Sur — $180000 — 9 días
+¿Querés que prepare mensajes de cobro?
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\01_tabular_limpio.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Hotel Río — $410000 — 37 días
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+¿Querés que prepare mensajes de cobro?
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\02_tabular_sucio_leve.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Hotel Río — $410000 — 36 días
+- ALMACEN NORTE — $250000 — 17 días
+- Librería Sur — $120000 — 4 días
+¿Querés que prepare mensajes de cobro?
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\03_encabezado_desplazado.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Hotel Río — $410000 — 37 días
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+¿Querés que prepare mensajes de cobro?
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\04_semantica_inestable.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+¿Querés que prepare mensajes de cobro?
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\05_color_como_dato.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Hotel Río — $410000 — 37 días
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+¿Querés que prepare mensajes de cobro?
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\06_multiproposito_pyme.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Hotel Río — $410000 — 37 días
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+¿Querés que prepare mensajes de cobro?
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\07_formulas_ocultos.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Hotel Río — $410000 — 37 días
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+¿Querés que prepare mensajes de cobro?
+
+REPORTE_PATH=E:\BuenosPasos\smartexcel\poc-agente-pyme\agent\output\reporte_operativo.txt
+
+=== RUN STDERR ===
+C:\Users\PC\AppData\Roaming\Python\Python314\site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (7.2.0)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+
+=== BACKEND LOG ===
+C:\Users\PC\AppData\Roaming\Python\Python314\site-packages\requests\__init__.py:113: RequestsDependencyWarning: urllib3 (2.6.3) or chardet (7.2.0)/charset_normalizer (3.4.4) doesn't match a supported version!
+  warnings.warn(
+INFO:     Started server process [18900]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+Hoy tens deudas vencidas relevantes:
+- Distribuidora Centro  $320000  22 das
+- Almacen Norte  $250000  17 das
+- Textil Sur  $180000  9 das
+Quers que prepare mensajes de cobro?
+Mensaje enviado a Telegram correctamente.
+Telegram API Response: 200
+INFO:     127.0.0.1:59298 - "POST /findings HTTP/1.1" 200 OK
+Hoy tens deudas vencidas relevantes:
+- Hotel Ro  $410000  37 das
+- Distribuidora Centro  $320000  22 das
+- Almacen Norte  $250000  17 das
+Quers que prepare mensajes de cobro?
+Mensaje enviado a Telegram correctamente.
+Telegram API Response: 200
+INFO:     127.0.0.1:59301 - "POST /findings HTTP/1.1" 200 OK
+Hoy tens deudas vencidas relevantes:
+- Hotel Ro  $410000  36 das
+- ALMACEN NORTE  $250000  17 das
+- Librera Sur  $120000  4 das
+Quers que prepare mensajes de cobro?
+Mensaje enviado a Telegram correctamente.
+Telegram API Response: 200
+INFO:     127.0.0.1:59304 - "POST /findings HTTP/1.1" 200 OK
+Hoy tens deudas vencidas relevantes:
+- Hotel Ro  $410000  37 das
+- Distribuidora Centro  $320000  22 das
+- Almacen Norte  $250000  17 das
+Quers que prepare mensajes de cobro?
+Mensaje enviado a Telegram correctamente.
+Telegram API Response: 200
+INFO:     127.0.0.1:59306 - "POST /findings HTTP/1.1" 200 OK
+Hoy tens deudas vencidas relevantes:
+- Distribuidora Centro  $320000  22 das
+- Almacen Norte  $250000  17 das
+Quers que prepare mensajes de cobro?
+Mensaje enviado a Telegram correctamente.
+Telegram API Response: 200
+INFO:     127.0.0.1:59310 - "POST /findings HTTP/1.1" 200 OK
+Hoy tens deudas vencidas relevantes:
+- Hotel Ro  $410000  37 das
+- Distribuidora Centro  $320000  22 das
+- Almacen Norte  $250000  17 das
+Quers que prepare mensajes de cobro?
+Mensaje enviado a Telegram correctamente.
+Telegram API Response: 200
+INFO:     127.0.0.1:59313 - "POST /findings HTTP/1.1" 200 OK
+Hoy tens deudas vencidas relevantes:
+- Hotel Ro  $410000  37 das
+- Distribuidora Centro  $320000  22 das
+- Almacen Norte  $250000  17 das
+Quers que prepare mensajes de cobro?
+Mensaje enviado a Telegram correctamente.
+Telegram API Response: 200
+INFO:     127.0.0.1:59316 - "POST /findings HTTP/1.1" 200 OK
+Hoy tens deudas vencidas relevantes:
+- Hotel Ro  $410000  37 das
+- Distribuidora Centro  $320000  22 das
+- Almacen Norte  $250000  17 das
+Quers que prepare mensajes de cobro?
+Mensaje enviado a Telegram correctamente.
+Telegram API Response: 200
+INFO:     127.0.0.1:59318 - "POST /findings HTTP/1.1" 200 OK

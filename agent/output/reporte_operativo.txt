@@ -1,0 +1,41 @@
+=== Ejecucion Pipeline Local MVP ===
+timestamp: 2026-03-26T15:33:18
+backend_url: http://127.0.0.1:8000/findings
+
+[excel] E:\BuenosPasos\smartexcel\poc-agente-pyme\agent\data\cobranzas.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+- Textil Sur — $180000 — 9 días
+¿Querés que prepare mensajes de cobro?
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\07_formulas_ocultos.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Hotel Río — $410000 — 37 días
+- Distribuidora Centro — $320000 — 22 días
+- Almacen Norte — $250000 — 17 días
+¿Querés que prepare mensajes de cobro?
+warnings:
+[{"code": "hidden_relevant_rows", "message": "Hay filas ocultas con datos en columnas relevantes.", "details": {"rows": [6]}}, {"code": "formula_non_relevant_detected", "message": "Se detectaron fórmulas en columnas no relevantes para el scoring MVP; se registran solo como trazabilidad.", "details": {"total_count": 4, "columns": [{"column": "Saldo", "column_letter": "F", "rows": [4, 5, 6, 7], "count": 4}]}}]
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\05_color_como_dato.xlsx
+status_code: 200
+summary:
+No pude construir un hallazgo confiable porque este archivo depende de semántica por color, fuera del alcance del MVP actual.
+warnings:
+[{"code": "color_semantics_out_of_scope", "message": "Este caso depende de semantica por color y queda fuera de alcance del MVP actual.", "details": {}}]
+
+[excel] E:\BuenosPasos\smartexcel\test_pack_excel_poc\08_montos_mixtos_signos.xlsx
+status_code: 200
+summary:
+Hoy tenés deudas vencidas relevantes:
+- Cliente G — $250000 — 21 días
+- Cliente D — $120000 — 37 días
+- Cliente A — $120000 — 22 días
+¿Querés que prepare mensajes de cobro?
+warnings:
+[{"code": "mixed_amount_parsing_warning", "message": "Se detectaron montos con formatos mixtos o moneda ambigua; se usaron solo los valores interpretables para el scoring MVP.", "details": {"rows": [6, 7], "raw_values": ["USD 300", "abc"], "issues": [{"row": 6, "raw_value": "USD 300", "reason": "currency_ambiguous"}, {"row": 7, "raw_value": "abc", "reason": "non_numeric"}]}}]
