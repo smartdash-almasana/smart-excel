@@ -15,6 +15,13 @@ Documentacion de continuidad:
 - [docs/SPEC_DRIVEN_BASELINE.md](./docs/SPEC_DRIVEN_BASELINE.md)
 - [docs/FILE_MANIFEST.md](./docs/FILE_MANIFEST.md)
 
+## Gobernanza documental
+
+- [Antigravity Index](../.antigravity/README.md)
+- [Rules Index](../.antigravity/rules/README.md)
+- [Knowledge Index](../.antigravity/knowledge/README.md)
+- [Specs Index](../.antigravity/specs/README.md)
+
 ## Que es poc-agente-pyme
 
 Es un modulo local de prueba para cargar Excel de cobranzas, sacar deudores prioritarios y enviar un resumen por Telegram. El flujo real visible en el repo conecta:
